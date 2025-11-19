@@ -1,0 +1,88 @@
+
+    /* Custom CSS */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    /* Navbar */
+    .navbar ,.navbar-expand-lg{
+      background-color: #003366;
+  
+    }
+    .navbar-brand, .nav-link {
+      color: #fff !important;
+    }
+    .nav-link:hover {
+      color: #ffcc00 !important;
+      border: 1px solid rgb(122, 1, 1);
+      border-radius: 25px;
+      background-color: rgb(122, 1, 1);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url(architecture-independence-palace-ho-chi-minh-city.jpg) center/cover no-repeat;
+      height: 700px;
+      display:flex;
+      justify-content: center;
+      align-items: center;
+      color: yellow;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size:50px;
+      font-weight: bold;
+    }
+    .hero p {
+      font-size: 25px;
+    }
+
+    /* About Section */
+    #about {
+      padding: 60px 0;
+    }
+    #about h2 {
+      color: #003366;
+      margin-bottom: 20px;
+    }
+
+    /* Courses Section */
+    #courses {
+      background-color: #ffffff;
+      padding: 60px 0;
+    }
+    #courses h2 {
+      color: #003366;
+      margin-bottom: 30px;
+    }
+    .course-card {
+      border: none;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .course-card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* Footer */
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+ marquee{
+    border: 2px solid #003366;
+    padding-top: 10px;
+    background-color: #003366;
+    color: #f8f9fa;
+    border-radius: 25px;
+    font-weight: bold;
+ }
+
+ #aa{
+
+ text-decoration: none;
+
+ }
